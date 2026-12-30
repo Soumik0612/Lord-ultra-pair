@@ -1,0 +1,6 @@
+{
+  "name": "PairForge",
+  "description": "WhatsApp bot phone-number pairing portal and GitHub-ready repository ZIP exporter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
